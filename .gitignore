@@ -1,0 +1,149 @@
+# =============================================
+# FICHIERS À EXCLURE DE GITHUB
+# Projet: File Organizer Pro
+# =============================================
+
+# --------------------------
+# Compilation et build
+# --------------------------
+build/
+dist/
+installer/
+*.spec
+*.pyc
+__pycache__/
+*.egg-info/
+*.egg
+*.whl
+
+# --------------------------
+# Environnements virtuels
+# --------------------------
+venv/
+env/
+.venv/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+pip-wheel-metadata/
+share/python-wheels/
+
+# --------------------------
+# Fichiers de configuration locaux
+# --------------------------
+config.json
+config_local.json
+*.local.json
+*.local
+.env
+.env.local
+.env.*.local
+*.secret
+*.key
+*.pem
+*.crt
+*.cer
+
+# --------------------------
+# Logs et données temporaires
+# --------------------------
+logs/
+*.log
+*.log.*
+*.txt.log
+organizer_log_*.json
+*.report.json
+*.tmp
+*.temp
+*.cache
+*.cached
+.cache/
+.cached/
+
+# --------------------------
+# Fichiers IDE
+# --------------------------
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --------------------------
+# Fichiers de backup
+# --------------------------
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.patch
+*.diff
+*.tmp_backup
+
+# --------------------------
+# Fichiers système
+# --------------------------
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.exe
+*.dmg
+*.deb
+*.rpm
+
+# --------------------------
+# Fichiers de test
+# --------------------------
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.cover
+*.py,cover
+.mypy_cache/
+.ruff_cache/
+.flake8
+
+# --------------------------
+# Documentation générée
+# --------------------------
+docs/_build/
+docs/api/
+site/
+_jekyll/
+_site/
+
+# --------------------------
+# Fichiers de l'application générés
+# --------------------------
+logs/
+cache/
+temp/
+
+
+# --------------------------
+# Fichiers de distribution
+# --------------------------
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# --------------------------
+# Fichiers de version
+# --------------------------
+version.py
+__version__.py

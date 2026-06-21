@@ -1,0 +1,25 @@
+file_organizer/
+│
+├── main.py
+├── requirements.txt
+│
+├── models/
+│   ├── __init__.py
+│   ├── file_model.py
+│   └── config_model.py
+│
+├── views/
+│   ├── __init__.py
+│   ├── main_view.py
+│   ├── config_view.py
+│   └── styles.py
+│
+├── controllers/
+│   ├── __init__.py
+│   ├── main_controller.py
+│   └── config_controller.py
+│
+└── utils/
+    ├── __init__.py
+    ├── file_utils.py
+    └── logger.py

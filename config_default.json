@@ -1,0 +1,45 @@
+{
+  "Images": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".ico",
+    ".gif",
+    ".bmp"
+  ],
+  "Livres": [
+    ".pdf",
+    ".epub",
+    ".mobi"
+  ],
+  "Videos": [
+    ".mp4",
+    ".mkv",
+    ".avi",
+    ".mov"
+  ],
+  "Docs": [
+    ".docx",
+    ".txt",
+    ".doc",
+    ".xlsx",
+    ".pptx"
+  ],
+  "Apps": [
+    ".exe",
+    ".msi"
+  ],
+  "Audio": [
+    ".mp3",
+    ".wav",
+    ".m4a",
+    ".flac"
+  ],
+  "Archives": [
+    ".zip",
+    ".rar",
+    ".7z",
+    ".tar",
+    ".gz"
+  ]
+}

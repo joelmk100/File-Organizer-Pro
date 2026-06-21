@@ -1,0 +1,18 @@
+LICENCE LOGICIEL FILEORGANIZERPRO
+
+Copyright © Joël Mk 2026
+
+1. DROITS D'UTILISATION
+Vous avez le droit d'utiliser ce logiciel sur votre ordinateur personnel ou professionnel.
+
+2. DISTRIBUTION
+Vous pouvez distribuer ce logiciel gratuitement, à condition de ne pas le modifier.
+
+3. RESPONSABILITÉ
+L'auteur ne peut être tenu responsable des dommages causés par l'utilisation de ce logiciel.
+
+4. MODIFICATIONS
+Toute modification du logiciel est interdite sans autorisation.
+
+5. COPYRIGHT
+Ce logiciel est protégé par les lois sur le droit d'auteur.
